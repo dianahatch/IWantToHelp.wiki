@@ -7,7 +7,8 @@
 ## Starting on Github
 Github has it's own unique formatting for documentation. It reminds me of blogger, so far.
 
-### My first Table. It will be a simple schedule for the upcoming week.
+### My first Table.
+It will be a simple schedule for the upcoming week. 
 | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
 | --- | --- | --- | --- | --- | --- | ---|
 | Rest/Brainstorm | Gather Materials | Structure the lesson | Rehearse the lesson | Make any changes | Rehearse the lesson| Execute! | 
