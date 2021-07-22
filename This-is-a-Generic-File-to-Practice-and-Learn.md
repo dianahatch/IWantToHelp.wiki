@@ -24,4 +24,4 @@ Now, I will try setting up an email to link.
 Next, I will make a TOC. But I of course will place the TOC at the very top. :) 
 
 Lastly, I am learning how to link to a Youtube video. It takes a few more steps. Wish me luck!
-[Oquirrh Mtn Bell Choir is so neat!](https://github.com/dianahatch/IWantToHelp/blob/main/OMBC%20Screenshot.png)(https://youtu.be/9n9s4ePMSPw)
+![](https://github.com/dianahatch/IWantToHelp/blob/main/OMBC%20Screenshot.png)
