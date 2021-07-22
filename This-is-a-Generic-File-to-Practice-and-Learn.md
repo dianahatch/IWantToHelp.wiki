@@ -1,3 +1,7 @@
+# Table of Content
+1.[My Topic Title](#You've-Got-to-Start-Somewhere!)
+2.[My topic subtitle](#Starting-on-Github)
+
 # You've Got to Start Somewhere!
 ## Starting on Github
 Github has it's own unique formatting for documentation. It reminds me of blogger, so far.
@@ -15,3 +19,5 @@ I learned how to insert an image. This is my test image:
 
 Now, I will try setting up an email to link. 
 [dianahatch@gmail.com](mailto:dianahatch@gmail.com)
+
+Next, I will make a TOC. But I of course will place the TOC at the very top. :) 
