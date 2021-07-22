@@ -24,4 +24,4 @@ Now, I will try setting up an email to link.
 Next, I will make a TOC. But I of course will place the TOC at the very top. :) 
 
 Lastly, I am learning how to link to a Youtube video. It takes a few more steps. Wish me luck!
-![](https://github.com/dianahatch/IWantToHelp/blob/main/OMBC%20Screenshot.png)
+[![Alt text](https://img.youtube.com/vi/VID/0.jpg)](https://www.youtube.com/watch?v=VID)
