@@ -10,4 +10,4 @@ My first Table. It will be a simple schedule for the upcoming week.
 My first table was pretty easy & fun to see! The syntax for creating a table is easy.
 
 I learned how to insert an image. This is my test image:
-https://github.com/dianahatch/IWantToHelp/blob/main/lakepoint%20sunset.jpg
+
