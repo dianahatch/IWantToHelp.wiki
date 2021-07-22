@@ -1,5 +1,6 @@
 # Table of Content
 1.[My Topic Title](#You've-Got-to-Start-Somewhere!)
+
 2.[My topic subtitle](#Starting-on-Github)
 
 # You've Got to Start Somewhere!
