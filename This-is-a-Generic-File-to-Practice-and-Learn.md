@@ -12,3 +12,6 @@ My first table was pretty easy & fun to see! The syntax for creating a table is 
 I learned how to insert an image. This is my test image:
 
 ![This is a pic I took on my way home.](https://github.com/dianahatch/IWantToHelp/blob/main/lakepoint%20sunset.jpg)
+
+Now, I will try setting up an email to link. 
+[dianahatch@gmail.com](mailto:dianahatch@gmail.com)
