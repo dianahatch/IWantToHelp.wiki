@@ -38,7 +38,7 @@ Now, I will try setting up an email to link. This is my email address, no spammi
 [dianahatch@gmail.com](mailto:dianahatch@gmail.com)
 
 ## **MAKING A TABLE OF CONTENT** 
-I learned how to make a TOC, but the instructor's instructions didn't work for me. So I figured out how to do it on my own. It could be an incorrect way, but it work! Of course the TOC is located at the very top. :) So, click here to see it: [My TOC at the very top of this page](https://github.com/dianahatch/IWantToHelp/wiki/This-is-a-Generic-File-to-Practice-and-Learn/_edit#table-of-content)
+I learned how to make a TOC, but the instructor's instructions didn't work for me. So I figured out how to do it on my own. It could be an incorrect way, but it seems to work! Of course the TOC is located at the very top, so, click here to see it: [My TOC at the very top of this page](https://github.com/dianahatch/IWantToHelp/wiki/This-is-a-Generic-File-to-Practice-and-Learn/_edit#table-of-content)
 
 ## **INSERTING A VIDEO** 
 Inserting a video took some googling and time because it takes a few more steps. Wish me luck!
